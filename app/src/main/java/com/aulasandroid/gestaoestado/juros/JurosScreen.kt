@@ -42,7 +42,7 @@ fun JurosScreen(
 //
 //    var tempo by remember {
 //        mutableStateOf("")
-//    }
+//    }v
     val capital by jurosScreenViewModel.capital.observeAsState(initial = "")
 
     val taxa by jurosScreenViewModel.taxa.observeAsState(initial = "")

@@ -6,6 +6,7 @@ import androidx.lifecycle.ViewModel
 import com.aulasandroid.gestaoestado.calculos.calcularJuros
 import com.aulasandroid.gestaoestado.calculos.calcularMontante
 
+
 class JurosScreenViewModel: ViewModel() {
     private val _capitalState = MutableLiveData<String>()
     var capital: LiveData<String> = _capitalState
